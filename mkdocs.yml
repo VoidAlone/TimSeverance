@@ -33,6 +33,9 @@ markdown_extensions:
 plugins:
   - search
   - roamlinks 
+  - gen-files:
+      scripts:
+        - scripts/generate_source_index.py
 
 extra_css:
   - stylesheets/extra.css
